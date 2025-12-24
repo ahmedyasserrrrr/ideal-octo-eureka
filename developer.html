@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Property Details</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    #heroTrack { will-change: transform; }
+
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+    }
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+
+<body class="bg-[#f1f1ee] overflow-x-hidden">
+
+<section class="w-full pb-28">
+
+  <!-- HERO SWIPE -->
+  <div class="relative w-full h-[44vh] overflow-hidden">
+    <div id="heroTrack" class="flex h-full transition-transform duration-300 ease-out touch-pan-x">
+      <img src="pexels-apasaric-325193.jpg"
+           class="min-w-full w-screen h-[44vh] object-cover flex-shrink-0" />
+      <img src="pexels-d123x-1730814.jpg"
+           class="min-w-full w-screen h-[44vh] object-cover flex-shrink-0" />
+      <img src="pexels-enginakyurt-3656188.jpg"
+           class="min-w-full w-screen h-[44vh] object-cover flex-shrink-0" />
+    </div>
+
+    <!-- TOP BAR -->
+    <div class="absolute top-5 left-5 right-5 flex justify-between items-center">
+      <button class="flex items-center gap-2 bg-white/90 backdrop-blur-md px-4 py-2 rounded-full text-[13px] font-medium">
+        <i class="fa-solid fa-arrow-left text-[12px]"></i> Go Back
+      </button>
+      <button class="bg-white/90 backdrop-blur-md w-9 h-9 rounded-full flex items-center justify-center">
+        <i class="fa-solid fa-ellipsis-vertical text-sm"></i>
+      </button>
+    </div>
+
+    <!-- STATUS -->
+    <span class="absolute top-[90px] left-5 bg-black/60 text-white text-[11px] px-4 py-1.5 rounded-full">
+      Open for sale
+    </span>
+
+    <!-- HEART -->
+    <button class="absolute top-[90px] right-5 bg-white/90 w-9 h-9 rounded-full flex items-center justify-center">
+      <i class="fa-regular fa-heart text-sm"></i>
+    </button>
+
+    <!-- TITLE -->
+    <div class="absolute bottom-12 left-6 right-6 text-white">
+      <h1 class="text-[26px] leading-[30px] font-semibold">
+        Lakeshore<br/>Blvd West
+      </h1>
+      <p class="text-[13px] opacity-90 mt-1">Celina, Delaware</p>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="relative bg-white rounded-t-[32px] -mt-8 px-6 pt-7 space-y-8">
+
+    <!-- PRICE -->
+    <div class="text-[24px] font-semibold">$3,822</div>
+
+    <!-- INFO -->
+    <div class="flex justify-between">
+      <div>
+        <p class="text-[15px] font-medium">Residence</p>
+        <p class="text-[13px] text-gray-500">4 Beds · 2 Bath · 1493m²</p>
+      </div>
+      <span class="text-[13px] text-gray-400">Penthouse</span>
+    </div>
+
+    <!-- DESC -->
+    <p class="text-[13px] text-gray-500 leading-[20px]">
+      The House "Neither Big Nor Small" Is Designed For A Single Family.
+      The Entrance Hall Includes The Living Area...
+    </p>
+
+    <!-- FEATURES -->
+    <div>
+      <h3 class="text-[15px] font-semibold mb-3">Features</h3>
+      <div class="grid grid-cols-2 gap-y-3 text-[13px] text-gray-600">
+        <div class="flex gap-2"><i class="fa-solid fa-car text-gray-400"></i> Parking</div>
+        <div class="flex gap-2"><i class="fa-solid fa-dumbbell text-gray-400"></i> Gym</div>
+        <div class="flex gap-2"><i class="fa-solid fa-water-ladder text-gray-400"></i> Pool</div>
+        <div class="flex gap-2"><i class="fa-solid fa-tree text-gray-400"></i> Garden</div>
+      </div>
+      <hr class="my-4">
+    </div>
+
+    <!-- LOCATION -->
+    <div>
+      <h3 class="text-[15px] font-semibold mb-3">Location</h3>
+      <div class="w-full h-[160px] bg-gray-200 rounded-2xl flex items-center justify-center text-sm text-gray-500">
+        Map Placeholder
+      </div>
+      <hr class="my-4">
+    </div>
+
+    <!-- FLOOR PLAN -->
+    <div>
+      <h3 class="text-[15px] font-semibold mb-3">Floor Plan</h3>
+      <div class="w-full h-[180px] bg-gray-100 rounded-2xl flex items-center justify-center text-sm text-gray-500">
+        Floor Plan Image
+      </div>
+      <hr class="my-4">
+    </div>
+
+    <!-- PAYMENT PLAN -->
+    <div>
+      <h3 class="text-[15px] font-semibold mb-3">Payment Plan</h3>
+      <div class="grid grid-cols-2 gap-3 text-[13px] text-gray-600">
+        <div class="bg-gray-50 p-3 rounded-lg">
+          <p class="font-medium">Down Payment</p>
+          <p>$100,000</p>
+        </div>
+        <div class="bg-gray-50 p-3 rounded-lg">
+          <p class="font-medium">Installments</p>
+          <p>12 × $3000</p>
+        </div>
+      </div>
+      <hr class="my-4">
+    </div>
+
+    <!-- GALLERY -->
+    <div>
+      <h3 class="text-[15px] font-semibold mb-3">Gallery</h3>
+      <div class="grid grid-cols-2 gap-3">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" class="rounded-lg gallery-item cursor-pointer">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" class="rounded-lg gallery-item cursor-pointer">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" class="rounded-lg gallery-item cursor-pointer">
+        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914" class="rounded-lg gallery-item cursor-pointer">
+      </div>
+      <hr class="my-4">
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- BOTTOM BAR -->
+<div class="fixed bottom-0 left-0 right-0 bg-white border-t px-4 py-3 flex gap-3">
+  <button class="flex-1 border border-gray-300 rounded-full py-3 text-[13px] font-medium">
+    Explore in VR
+  </button>
+  <button class="flex-1 bg-[#1f2b24] text-white rounded-full py-3 text-[13px] font-medium">
+    Book a Call
+  </button>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <img id="lightbox-img" />
+</div>
+
+<script>
+  /* HERO SWIPE */
+  const track = document.getElementById("heroTrack");
+  let startX = 0;
+  let index = 0;
+  let slideWidth = window.innerWidth;
+
+  function updatePosition() {
+    track.style.transform = `translateX(-${index * slideWidth}px)`;
+  }
+
+  window.addEventListener("load", () => {
+    slideWidth = window.innerWidth;
+    updatePosition();
+  });
+
+  window.addEventListener("resize", () => {
+    slideWidth = window.innerWidth;
+    updatePosition();
+  });
+
+  track.addEventListener("touchstart", e => {
+    startX = e.touches[0].clientX;
+  });
+
+  track.addEventListener("touchend", e => {
+    const diff = startX - e.changedTouches[0].clientX;
+    if (diff > 60 && index < track.children.length - 1) index++;
+    if (diff < -60 && index > 0) index--;
+    updatePosition();
+  });
+
+  /* GALLERY LIGHTBOX */
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+
+  document.querySelectorAll(".gallery-item").forEach(img => {
+    img.onclick = () => {
+      lightbox.style.display = "flex";
+      lightboxImg.src = img.src;
+    };
+  });
+
+  lightbox.onclick = () => {
+    lightbox.style.display = "none";
+    lightboxImg.src = "";
+  };
+</script>
+
+</body>
+</html>
